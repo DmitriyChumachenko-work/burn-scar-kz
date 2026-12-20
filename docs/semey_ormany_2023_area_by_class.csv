@@ -1,0 +1,6 @@
+class,dnbr_upper,area_ha
+unburned,0.1,138546.8
+low,0.27,26064.8
+moderate-low,0.44,19191.6
+moderate-high,0.66,15770.8
+high,inf,3322.3

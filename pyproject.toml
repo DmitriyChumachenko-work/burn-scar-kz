@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "burn-scar-kz"
+version = "0.1.0"
+description = "Burned area and burn severity from free Sentinel-2 imagery (dNBR), checked against VIIRS/MODIS fire hotspots"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["numpy", "rasterio>=1.3", "shapely>=2.0"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+test = ["pytest"]
+
+[project.scripts]
+burnscar = "burnscar.cli:main"
