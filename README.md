@@ -6,10 +6,11 @@ then check it against NASA FIRMS hotspots.**
 ![Semey Ormany fire, June 2023, Sentinel-2 dNBR](docs/semey_ormany_2023.png)
 
 *Semey Ormany pine forest reserve (Abai region, Kazakhstan), fire of 8 June 2023. Pre-fire
-scenes 20 May / 1 June, post-fire 19 / 21 July 2023. The main scar is **46,500 ha**, and
-**59,400 ha** in total burned at "low" severity or above inside the window, in line with the
-~60,000 ha reported by
-[Sentinel Asia](https://sentinel-asia.org/EO/2023/article20230608KZ.html).
+scenes 20 May / 1 June, post-fire 19 / 21 July 2023. The four large patches of the scar
+cover about **54,500 ha** (the largest one is 46,500 ha);
+[Sentinel Asia](https://sentinel-asia.org/EO/2023/article20230608KZ.html) gives ~60,000 ha.
+The tool prints 59,400 ha for this window, because it also counts farm fields and dry grass
+outside the scar whose dNBR is above 0.10. Check the polygons before you quote a total.
 Run time: ~30 s on a laptop, no account, no downloads of full scenes.*
 
 ```bash
