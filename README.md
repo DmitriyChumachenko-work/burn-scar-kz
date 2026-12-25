@@ -39,7 +39,10 @@ burnscar map --bbox 80.46,50.26,81.11,50.66 \
 
 ## Hotspots: when and where it burned
 Download active-fire points from [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/download/)
-(VIIRS 375 m or MODIS, CSV; a free map key is needed only for the API) and run:
+(VIIRS 375 m or MODIS, CSV; a free map key is needed only for the API). For fires after
+2 November 2026 take NOAA-20 or NOAA-21: Suomi NPP
+[stopped delivering that day](https://www.earthdata.nasa.gov/news/blog/transitioning-from-suomi-npp-viirs-omps-what-firms-users-need-know),
+older data stay in the archive. Then run:
 ```bash
 burnscar hotspots fire_archive_SV-C2.csv --eps-km 2 --gap-days 3 --burned burnscar_out/burned.geojson
 ```
